@@ -137,7 +137,7 @@ None
 |:-|:-|:-|:-|:-|
 |||||
 
-### Cancel Like
+# Cancel Like
 > Delete /comment/:id/like
 
 ## Request
