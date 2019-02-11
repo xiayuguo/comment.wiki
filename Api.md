@@ -1,11 +1,216 @@
-### get all comments `Get /comments`
-### add comment `Post /comment`
-### edit comment `Put /comment/:id`
-### delete comment `Delete /comment/:id`
-### reply to comment `Post /comment/:id/reply`
-### like `Post /comment/:id/like`
-### dislike `Post /comment/:id/dislike`
-### cancel like `Delete /comment/:id/like`
-### cancel dislike `Delete /comment/:id/dislike`
-### get count of like `Get /comment/:id/likes`
-### get count of dislike `Get /comment/:id/dislikes`
+# Get all comments 
+> Get /comments
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Query:
+|Field|Is Required|Default|Remark|
+|:-|:-|:-|:-|
+||||
+
+## Response
+|Field|Value|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Add comment
+> Post /comment
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Edit comment
+> Put /comment/:id
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+
+# Delete comment 
+> Delete /comment/:id
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body: 
+None
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Reply to comment
+> Post /comment/:id/reply
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Like 
+> Post /comment/:id/like
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Dislike
+> Post /comment/:id/dislike
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+### Cancel Like
+> Delete /comment/:id/like
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+None
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Cancel Dislike
+> Delete /comment/:id/dislike
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Body:
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+## Response
+|Field|Type|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Get count of like 
+> Get /comment/:id/likes
+
+## Request
+### Headers:
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Query:
+|Field|Is Required|Default|Remark|
+|:-|:-|:-|:-|
+||||
+
+## Response
+|Field|Value|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
+
+# Get count of dislike
+> Get /comment/:id/dislikes
+
+## Request
+### HDefault
+
+|Field|Value|Is Required|Example|Remark|
+|:-|:-|:-|:-|:-|
+|Content-Type|application/json|Yes|||
+
+### Query:
+|Field|Is Required|Default|Remark|
+|:-|:-|:-|:-|
+||||
+
+## Response
+|Field|Value|Is Required|Default|Remark|
+|:-|:-|:-|:-|:-|
+|||||
